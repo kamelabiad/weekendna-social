@@ -1,0 +1,17 @@
+{
+ "music": "music/calm-acoustic-andriig.mp3",
+ "musicStart": 60,
+ "bpm": 123,
+ "shots": [
+  {"photo": "photos/baabdat/32-10.webp", "seconds": 3.23, "move": "zoom_in", "fy": 0.55,
+   "text": {"type": "hook", "en": "15 min from Beirut, and it feels like a village weekend"}},
+  {"photo": "photos/baabdat/32-02c.webp", "seconds": 3.23, "move": "pan_right", "framed": true,
+   "text": {"type": "title", "name": "Bayt Baabdat Guesthouse", "pill": "Baabdat, the Metn · 15 min from Beirut"}},
+  {"photo": "photos/baabdat/32-01c.webp", "seconds": 3.23, "move": "pan_up",
+   "text": {"type": "fact", "en": "Stone walls, a garden and a fireplace"}},
+  {"photo": "photos/baabdat/32-08.webp", "seconds": 3.23, "move": "zoom_out",
+   "text": {"type": "room", "name": "A private apartment", "en": "2 bedrooms, up to 5 guests", "price": "$80 / night, $100 on weekends"}},
+  {"photo": "photos/baabdat/32-10.webp", "seconds": 3.9, "move": "zoom_out", "fx": 0.4,
+   "text": {"type": "end", "name": "Bayt Baabdat Guesthouse", "price": "From $80 / night"}}
+ ]
+}

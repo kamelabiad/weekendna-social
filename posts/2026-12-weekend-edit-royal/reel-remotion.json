@@ -1,0 +1,17 @@
+{
+ "music": "music/oud-alexmorgan.mp3",
+ "musicStart": 40,
+ "bpm": 129,
+ "shots": [
+  {"photo": "photos/royal/54-08.webp", "seconds": 3.09, "move": "zoom_in", "framed": true,
+   "text": {"type": "hook", "en": "12 friends, one fireplace, up in the Cedars"}},
+  {"photo": "photos/royal/54-03.webp", "seconds": 3.09, "move": "pan_left", "framed": true,
+   "text": {"type": "title", "name": "Royal Chalets and Restaurant", "pill": "Bcharre & the Cedars"}},
+  {"photo": "photos/royal/54-10.webp", "seconds": 3.09, "move": "zoom_out", "framed": true,
+   "text": {"type": "fact", "en": "A fireplace, heating and a full kitchen"}},
+  {"photo": "photos/royal/54-04.webp", "seconds": 3.09, "move": "pan_right", "framed": true,
+   "text": {"type": "room", "name": "Near the ski slopes", "en": "6 bedrooms, up to 12 guests", "price": "$80 / night"}},
+  {"photo": "photos/royal/54-01.webp", "seconds": 3.9, "move": "zoom_out", "framed": true,
+   "text": {"type": "end", "name": "Royal Chalets and Restaurant", "price": "From $80 / night"}}
+ ]
+}
