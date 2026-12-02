@@ -913,14 +913,15 @@
       ],
       "instagram": null,
       "date": "2026-12-02",
-      "status": "scheduled",
-      "story_status": "scheduled",
+      "status": "published",
+      "story_status": "published",
       "story_video": "story.mp4",
       "story_music": "upbeat-gear-mixkit.mp3 @0s",
       "kind": "pure",
       "track": "shortlist",
       "season": "winter",
-      "note": "Wed 2 Dec shortlist carousel (weekly task 29 Nov): 3 fireplace stays near the ski slopes for 2 / 4 / 6 (Acampar studio 39 $80, Casa Verde 60 $180, Acampar two-bedroom 42 $200). First December post, so 'near the slopes' is allowed; snow photo on the cover is a winter photo, no snow promise. No collaborator, no owner tags. CTA save + send to the group chat. Built by tools/examples/make_near_slopes.py."
+      "note": "Wed 2 Dec shortlist carousel (weekly task 29 Nov): 3 fireplace stays near the ski slopes for 2 / 4 / 6 (Acampar studio 39 $80, Casa Verde 60 $180, Acampar two-bedroom 42 $200). First December post, so 'near the slopes' is allowed; snow photo on the cover is a winter photo, no snow promise. No collaborator, no owner tags. CTA save + send to the group chat. Built by tools/examples/make_near_slopes.py.",
+      "permalink": "https://www.instagram.com/p/DgdD424lKse/"
     },
     {
       "folder": "2026-12-weekend-edit-royal",
