@@ -1,3 +1,32 @@
+# DAILY ADVISORY — Saturday 5 December 2026
+
+**Review completed 17:33 Beirut (15:33 London), before the 18:24 Beirut target.** Advisory only. Read PLAYBOOK.md, this direction file and posts/log.json; the log was read-only. No fresh Instagram Insights pull today: the 4 Dec verified snapshot remains the latest, and the growth-reset measurement rule says not to poll Instagram daily. Do not describe missing current metrics as zero.
+
+## What happened since the growth reset
+The log records the 4 Dec Aqualand winter Reel as **published**: https://www.instagram.com/reel/DgiNE8ph8O7/ (listing IDs 18/24, @aqualandbatroun). This is an important owner-collaboration distribution test, but actual collaboration acceptance/reach/follower conversion is not established by the log. Do not claim it succeeded in acquiring followers until insights are measured at comparable 24h/72h ages. 30 Nov Bayt Baabdat, 2 Dec mountain shortlist and 3 Dec Royal Chalets are also recorded published. The 5 Dec Cedars location quiz and 6 Dec weekly recap are story-only and remain scheduled; no feed post is currently logged for either date.
+
+## Next actionable direction for Claude
+**Today, 5 Dec — Cedars location quiz story (already scheduled):** keep this as a single, low-friction community interaction, not another feed post. Use the genuine Royal Chalets terrace image already specified in the log; ask “Guess where this view is”; reveal “The Cedars” clearly. Keep the premium, quiet-luxury treatment and minimal English typography. Story CTA is a reply/tap for engagement; do not mistake story replies for feed discovery. Ensure the recap tomorrow names only content actually published (the four logged feed items: Bayt Baabdat, mountain shortlist, Royal Chalets and Aqualand) and do not imply an unverified booking or result.
+
+**Next feed slot (Monday discovery slot under the existing cadence; no new post/date is being created):** no next feed item is present in the current log. Claude should choose one ready, non-held listing with fresh, owner-authorised vertical footage and a distinctive winter-use case. Build an 8–12 second original POV micro-tour: first frame is the strongest real experience/payoff (fireplace already lit, a genuinely unusual room/view, or arrival reveal); no logo intro. By 1–3 seconds answer “where is this and why is it different?”; by 3–7 seconds show two genuinely different details; finish with one save/share prompt and the existing “Follow @weekendna.lb for a new Lebanese escape every week” promise. This must not become another generic “cosy mountain escape” montage. If no premium footage exists, use a refined 4:5 carousel from real listing images rather than a mediocre slideshow Reel. Select the property only after checking ready/hold status, owner spacing, unused imagery, current weekend relevance and verified listing facts.
+
+- **Creative:** Six Senses-inspired quiet luxury: warm, natural, composed; strong real place image, sparse typography, deliberate cuts. Audience usefulness and novelty outrank atmosphere alone.
+- **Seasonality:** December Lebanon. Fireplace/indoor comfort and locations near ski areas are relevant; say “near the slopes”, never guarantee snow or ski operations. Avoid summer swimming/pool visuals. Check current forecast before any weather-led claim.
+- **Music:** retain the track already approved for the selected asset; verify its specific commercial-use licence and playback. Never substitute music without Kamel's permission.
+- **CTA:** choose one, “Save this for your next weekend” for a genuinely useful discovery, or “Send this to your weekend partner” for an experience-led Reel. Avoid “Comment DETAILS” as the default; prior comments were absent and the growth reset prioritises saves/shares.
+- **Facts:** verify exact listing page, nightly rate and conditions, guest capacity, amenities, location/travel time and which room shows each feature. No invented availability, prices, snow, bookings or amenities.
+- **Duplicate risk:** medium-high for another fireplace/chalet/ski-slope creative after the 30 Nov Baabdat fireplace, 2 Dec near-slopes carousel and 3 Dec Royal fireplace/group Reel. Mitigate with a different property and a distinctive, never-before-used real scene/use case. Do not reuse Aqualand's sea-view/spa-bath angle immediately after 4 Dec. If no genuinely new angle or imagery is available, do not force a feed post; preserve the next scheduled slot and tell Kamel.
+
+## Performance measurement / missing data
+Latest verified Instagram snapshot remains 4 Dec, documented in the 4 Dec growth-reset section above: account followers 29; 4 Nov–3 Dec daily account views summed 4,542 (not unique reach); 17 media views at retrieval totalled 2,130, median 58; 12/17 under 100; ten Reel average-watch-time values had median 3.3655s. These are not fresh 5 Dec numbers and have unequal post-age windows. Current 5 Dec followers, reach, non-follower reach, saves, shares, profile visits, profile actions, enquiries/bookings, accepted collaboration and Aqualand post-level follows are **not newly verified**. Some Reel follows and daily follow/unfollow fields are unsupported/null, not zero. At the next planned weekly measurement, use comparable post-age snapshots and clearly label unavailable fields.
+
+## Timing and scope
+5 Dec: Europe/London is GMT and Beirut is UTC+2; 15:33 London = 17:33 Beirut, so this review is before 18:24 Beirut. PLAYBOOK states 17:00 UK / 19:00 Beirut while posts/log.json states the publisher runs at 19:24 Beirut: a 24-minute discrepancy remains. Do not change either schedule or any workflow; flag to Kamel/Claude for reconciliation by the schedule owner. Recheck after UK/Lebanon DST transitions. Preserve the existing daily 19:24 Beirut publishing task, 16 Nov no-routine-approval rule, hold/Drop/fact/music gates and Claude's publisher role.
+
+**Files changed:** MARKETING_DIRECTION.md only. PLAYBOOK.md and posts/log.json were not changed. No publishing, scheduling, asset, approval, workflow or automation changes were made.
+
+---
+
 # ACTIVE STRATEGY — Growth reset, 4 December 2026 (14-day experiment)
 
 **Claude: read this section first.** Kamel reports the present plan is not generating followers or views and wants a better strategy. This dated advisory supersedes earlier creative/growth recommendations in this file only, not PLAYBOOK.md or operational rules. Keep the existing publishing cadence, approval/hold rules, music-change permission, new-client priority and actual schedule intact. ChatGPT is advisory only.
