@@ -1,0 +1,21 @@
+{
+ "music": "music/oud-alexmorgan.mp3",
+ "musicStart": 12,
+ "bpm": 130,
+ "shots": [
+  {"photo": "photos/majestic/23-03.webp", "seconds": 2.608, "move": "zoom_in", "fy": 0.6,
+   "text": {"type": "hook", "en": "A seaside town lived in since the Stone Age"}},
+  {"photo": "photos/majestic/45-02.webp", "seconds": 2.608, "move": "pan_right", "fx": 0.75,
+   "text": {"type": "title", "name": "Byblos", "pill": "UNESCO World Heritage town"}},
+  {"photo": "photos/majestic/23-01.webp", "seconds": 2.608, "move": "zoom_out",
+   "text": {"type": "room", "name": "Majestic Byblos Grand Hotel", "en": "Deluxe Room: a private balcony, sea or town view", "price": "$130 / night"}},
+  {"photo": "photos/majestic/45-04.webp", "seconds": 2.608, "move": "pan_left",
+   "text": {"type": "room", "name": "Majestic Room", "en": "More space, a sofa bed and a balcony", "price": "$150 / night"}},
+  {"photo": "photos/majestic/47-01.webp", "seconds": 2.608, "move": "pan_up",
+   "text": {"type": "room", "name": "Family Suite", "en": "2 bedrooms and a living room, up to 4", "price": "$305 / night"}},
+  {"photo": "photos/majestic/23-03.webp", "seconds": 2.608, "move": "zoom_out", "fx": 0.6,
+   "text": {"type": "fact", "en": "Old Byblos by day, a sea-view balcony at night"}},
+  {"photo": "photos/majestic/45-02.webp", "seconds": 4.915, "move": "zoom_out", "fx": 0.75,
+   "text": {"type": "end", "name": "Majestic Byblos Grand Hotel", "price": "From $130 / night"}}
+ ]
+}

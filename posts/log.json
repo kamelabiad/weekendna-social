@@ -965,6 +965,98 @@
       "story_video": "story.mp4",
       "story_music": "warm-acoustic-atlasaudio.mp3 @80s",
       "note": "Sun recap + 'Where next?' (reply CHOUF, BATROUN or BEKAA). Recap names Metn, Faraya, the Cedars, Batroun: if any of the week's posts did not go out, rebuild before publishing. Built by tools/examples/make_stories_dec01_06.py."
+    },
+    {
+      "folder": "2026-12-discovery-byblos",
+      "type": "reel",
+      "owner": "Majestic Byblos Grand Hotel (Byblos discovery Reel)",
+      "listing_ids": [
+        23,
+        45,
+        47
+      ],
+      "instagram": "majesticbyblos",
+      "date": "2026-12-07",
+      "status": "scheduled",
+      "video": "reel.mp4",
+      "kind": "collab",
+      "track": "discovery",
+      "season": "winter",
+      "music": "oud-alexmorgan.mp3 @12s",
+      "note": "Mon 7 Dec Discovery Reel (weekly task 6 Dec). Region-led: Byblos, UNESCO town 'continuously inhabited since Neolithic times' (sources.txt). Second round for Majestic (last 31 Oct, monthly kit due), new angle: winter town break, balcony view first. Facts from listings 23/45/47. CTA send to your weekend partner; Save end card, Follow last. 18.7 s. Winter fit: hotel stay, no sea/swimming."
+    },
+    {
+      "folder": "2026-12-stories-08",
+      "type": "stories",
+      "owner": "Weekendna (stories)",
+      "date": "2026-12-08",
+      "story_status": "scheduled",
+      "kind": "stories",
+      "season": "winter",
+      "story_video": "story.mp4",
+      "story_music": "upbeat-gear-mixkit.mp3 @0s",
+      "note": "Tue question story: 'How many are you this weekend?' reply 2, 4 or 6+ (Gray House dining photo, teaser for Thu). Built by tools/examples/make_week_dec07_13.py."
+    },
+    {
+      "folder": "2026-12-winter-under-100",
+      "type": "carousel",
+      "owner": "Weekendna (shortlist: 3 winter weekends, $100 a night or less)",
+      "listing_ids": [
+        32,
+        48,
+        65
+      ],
+      "instagram": null,
+      "date": "2026-12-09",
+      "status": "scheduled",
+      "story_status": "scheduled",
+      "kind": "pure",
+      "track": "shortlist",
+      "season": "winter",
+      "story_video": "story.mp4",
+      "story_music": "calm-acoustic-andriig.mp3 @30s",
+      "note": "Wed 9 Dec shortlist carousel (weekly task 6 Dec): Bayt Baabdat ($80, $100 weekends, fireplace), Le Grey Haven ($80, Batroun), Solitere Cozy Studio ($58, Byblos). No collaborator/tags (roundup). Interior photos only, no pool. CTA save + send to the group chat. Built by tools/examples/make_week_dec07_13.py."
+    },
+    {
+      "folder": "2026-12-weekend-edit-gray",
+      "type": "reel",
+      "owner": "The Gray House (The Weekend Edit)",
+      "listing_ids": [
+        55
+      ],
+      "instagram": null,
+      "date": "2026-12-10",
+      "status": "scheduled",
+      "video": "reel.mp4",
+      "kind": "pure",
+      "track": "weekend-edit",
+      "season": "winter",
+      "music": "warm-acoustic-atlasaudio.mp3 @40s",
+      "note": "Thu 10 Dec THE WEEKEND EDIT (weekly task 6 Dec). Forecast 6 Dec: snow/rain Sun-Tue, then dry and partly cloudy Fri-Sun (no weather claim in caption). Pick: views + a house for 5 in Ghineh, 45 min from Beirut, heating and 24h power. Second item for Gray House (last 13 Nov Reel); new angle (Weekend Edit, wraparound-window opening, dining table, heating), different shots. No Instagram handle on file, so no collaborator. Save end card, Follow last. 19 s."
+    },
+    {
+      "folder": "2026-12-stories-12",
+      "type": "stories",
+      "owner": "Weekendna (stories)",
+      "date": "2026-12-12",
+      "story_status": "scheduled",
+      "kind": "stories",
+      "season": "winter",
+      "story_video": "story.mp4",
+      "story_music": "calm-acoustic-andriig.mp3 @90s",
+      "note": "Sat FAQ story: 'Do I pay Weekendna?' answer from weekendna.com/en/how-it-works (no booking fee, no online payment, agreed with the owner)."
+    },
+    {
+      "folder": "2026-12-stories-13",
+      "type": "stories",
+      "owner": "Weekendna (stories)",
+      "date": "2026-12-13",
+      "story_status": "scheduled",
+      "kind": "stories",
+      "season": "winter",
+      "story_video": "story.mp4",
+      "story_music": "oud-alexmorgan.mp3 @60s",
+      "note": "Sun recap (Byblos, Metn, Batroun, Ghineh) + Christmas teaser 'Christmas plans? Reply MOUNTAIN, CITY or SEA' (Christmas posts go in 15-18 Dec). If a week's post did not go out, rebuild before publishing."
     }
   ],
   "owners_without_instagram": [
@@ -1021,7 +1113,7 @@
     },
     "Majestic Byblos Grand Hotel": {
       "last_published": "2026-10-31",
-      "next_scheduled": null
+      "next_scheduled": "2026-12-07"
     },
     "Gracias Guesthouse": {
       "last_published": null,
@@ -1044,8 +1136,8 @@
       "next_scheduled": null
     },
     "The Gray House": {
-      "last_published": null,
-      "next_scheduled": "2026-11-13"
+      "last_published": "2026-11-13",
+      "next_scheduled": "2026-12-10"
     },
     "Solitere Suites": {
       "next_scheduled": "2026-11-23",
