@@ -1,3 +1,43 @@
+# DAILY ADVISORY — Sunday 6 December 2026
+
+**Repository review completed 18:20 Beirut (16:20 London), before the 18:24 Beirut target.** PLAYBOOK.md, this direction file and posts/log.json were reviewed. The log was read strictly read-only. No publishing or workflow action was taken.
+
+## Weekly scorecard — verified evidence only
+
+- Feed posts marked published in the log this week: **4** — Bayt Baabdat (30 Nov), mountain shortlist (2 Dec), Royal Chalets (3 Dec), Aqualand winter (4 Dec). This is repository status, not independent proof of Instagram distribution.
+- Weekendna stories marked published: 1 Dec and 5 Dec. The 6 Dec recap remains scheduled, not confirmed published.
+- Latest verified Instagram snapshot remains **4 Dec**, not a fresh Sunday snapshot: 29 account followers; for 4 Nov–3 Dec, daily account views summed 4,542 (not unique reach); 17 media records had 2,130 lifetime views at retrieval, median 58; 12/17 below 100; ten available Reel average-watch-time values had median 3.3655 seconds. These are not this week's totals.
+- **Fresh Sunday Instagram Insights unavailable:** Windsor.ai reads were blocked because the connected Free plan has two accounts (Google Analytics 4 and Instagram) but permits one. Current follower count, this-week reach/views, saves, shares, watch time, profile visits, follows, enquiries/bookings and collaboration acceptance are not verified. Do not substitute estimates or treat null as zero. User may need to disconnect one account or upgrade to restore reads; no connector settings were changed.
+- No comparable 24h/72h snapshots for Aqualand were retrieved, so do not claim its collaboration gained followers or outperformed. The log records publication, not accepted collaboration or partner sharing.
+
+## Next scheduled feed item — Monday 7 December: Majestic Byblos
+
+The log schedules a Discovery Reel featuring Majestic Byblos (listings 23, 45, 47; @majesticbyblos). This is a **second round** after 31 October, so duplicate risk is medium-high despite the new winter-town angle. The sources file checked 6 Dec records Byblos as continuously inhabited since Neolithic times and lists:
+- Deluxe Room: $130, balcony with Mediterranean or city view.
+- Majestic Room: $150, sofa bed and balcony.
+- Family Suite: $305, two bedrooms, living room, up to four, balcony with sea view.
+
+These are source-file facts, not live availability or rate guarantees. Claude must reconfirm current Weekendna listing pages before publication; describe rates as nightly only if current listing terms support it. Never imply availability or confirmed booking.
+
+**Creative brief for Claude:** Open on the strongest genuine, high-resolution balcony/old-town view belonging to the featured room; show the view immediately in frame one, no logo intro. Then cut to one distinct interior/detail and a short Byblos old-town winter context. Lead with “A winter city break in Byblos” (no unsupported weather claim). Six Senses-inspired quiet luxury: natural light, warm restrained grade, clean English-only type, deliberate pacing. Use only actual Weekendna listing photos or owner-authorised footage. The sources file does not prove image resolution/quality, and I did not inspect the rendered Reel or assets. If balcony imagery is low-resolution/framed, use a refined 4:5 real-photo carousel or hold for better authorised footage rather than forcing a weak Reel.
+
+- **CTA:** “Send this to your weekend partner”; retain “Follow @weekendna.lb for a new Lebanese escape every week” at the end. No comment-keyword CTA.
+- **Music:** retain "oud-alexmorgan.mp3 @12s" only if its individual commercial licence and playback are confirmed. Never swap music without Kamel's permission.
+- **Collaboration:** the owner message in the repo is a draft for Kamel to forward, not evidence it was sent. Acceptance is not verified. Kamel may forward the existing request and ask for fresh vertical footage/acceptance through the normal owner process; Claude must not claim collaboration until confirmed.
+- **Duplicate control:** do not reuse the 31 Oct opening sequence or simply re-zoom old balcony images. New winter-city framing and genuinely different room details are required. If there is no new visual value, do not force the post; preserve existing hold/readiness rules.
+
+## Following scheduled content
+- **9 Dec winter-under-$100 carousel:** logged prices are Bayt Baabdat $80 (weekend $100), Le Grey Haven $80, Solitere Cozy Studio $58. The source note is not proof of current rates/terms; recheck all three live listings and exact occupancy/price basis. Use “Three winter stays under $100 a night” only if all qualify on the same comparable basis. Use real listing interiors, distinct images, concise location/guest details, and “Save this for your next weekend.” No text-only cover or unverified amenities/availability claims.
+- **10 Dec The Gray House Weekend Edit:** new angle is wraparound-window view, dining table, heating, Ghineh; verify all listing facts and use genuine high-resolution footage. Avoid another generic fireplace montage. CTA send to your weekend partner.
+- **13 Dec recap:** include only items actually published, not merely scheduled.
+
+## Operational/timing
+Today is Sunday 6 Dec, UK is GMT and Beirut is UTC+2: 16:00 London corresponds to 18:00 Beirut; the preferred 18:24 Beirut review deadline is 16:24 London. This review completed before that deadline. PLAYBOOK specifies 17:00 UK / 19:00 Beirut, while posts/log.json documents 19:24 Beirut; the 24-minute discrepancy remains. Preserve the existing 19:24 Beirut publisher task and do not change either schedule. Recheck after DST changes. Preserve the 16 Nov no-routine-approval rule, hold/Friday Drop/fact/music gates, and Claude's publisher role.
+
+**Scope:** only this file is being updated. PLAYBOOK.md and posts/log.json remain untouched; no scripts, schedules, workflows, assets, approvals, posts or publishing actions changed.
+
+---
+
 # DAILY ADVISORY — Saturday 5 December 2026
 
 **Review completed 17:33 Beirut (15:33 London), before the 18:24 Beirut target.** Advisory only. Read PLAYBOOK.md, this direction file and posts/log.json; the log was read-only. No fresh Instagram Insights pull today: the 4 Dec verified snapshot remains the latest, and the growth-reset measurement rule says not to poll Instagram daily. Do not describe missing current metrics as zero.
