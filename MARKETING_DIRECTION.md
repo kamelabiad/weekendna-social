@@ -664,3 +664,30 @@ The 14-day growth reset already documented on 4 Dec is the appropriate controlle
 
 ## Protected scope
 This is an advisory decision only. Preserve Claude's existing daily 19:24 Beirut publishing task as requested; do not edit task schedules or workflows. Preserve all current approvals/hold/Drop/fact/music rules. Do not modify PLAYBOOK.md, posts/log.json, publishing scripts, schedules, workflows, assets, captions or approvals. No post creation, workflow dispatch or publishing.
+
+
+# Kamel decision — proceed with the controlled 14-day experiment, 8 December 2026
+
+Kamel has authorised proceeding with the existing evidence-led 14-day experiment. This is **not** permission for a wholesale repositioning or for changes to cadence, schedules, approvals, publishing, assets or operational tooling. The existing growth thesis and measurement gates above remain in force. Claude should apply the following recommendations within the already scheduled content only.
+
+## Immediate next-post brief — 9 December, Winter Under $100 carousel
+The log records this carousel as scheduled for 9 Dec. Keep the scheduled slot; do not create a replacement post or add another feed item. The existing caption names Bayt Baabdat Guesthouse ($80 weekdays / $100 weekends), Le Grey Haven ($80) and Solitere Suites Cozy Studio ($58). The caption file is not itself evidence that the rates and listing details remain current; no sources file is present in this post folder. Before publication, verify each listing on the live Weekendna pages/API: exact nightly rate, weekday/weekend conditions, occupancy, room/bed configuration, location, amenities, and whether fees or date restrictions change the advertised comparison. The “$100 a night or less” headline is valid only if all three options genuinely qualify on a like-for-like nightly basis for the dates/occupancy represented. If any fact or price fails verification, correct the claim through Claude's normal production process or do not make that claim; never imply availability.
+
+**Creative treatment:** make this a practical winter decision guide, not a decorative slideshow. Select the strongest real, listing-owned winter interior as the opening cover—ideally the fireplace/stone-wall image if that is genuinely the strongest high-resolution image among the five supplied files. Do not assume which file is best without opening and inspecting all five. Each property gets its own authentic image, with concise location, verified price basis and guest capacity. Keep Six Senses-inspired restraint, natural colour and minimal typography. The visual promise should be legible immediately: “3 winter stays under $100/night” only after all three pass the price check. No logo-first cover and no text-only feed slide.
+
+**CTA:** retain the useful “Save this and send it to your group chat” action; it asks for both a save and a share with a clear planning purpose. Avoid adding a comment-keyword mechanic. Follow line remains last.
+
+**Seasonality:** it is December, not November. Winter positioning is appropriate: fireplaces, heating and cosy indoor comfort. Do not use summer pool/beach visuals, imply snow, or claim ski access/weather without current evidence.
+
+**Duplicate risk: medium–high.** Bayt Baabdat has already featured in the 30 Nov discovery Reel and mountain stays appeared in the 2 Dec carousel. Reduce repetition by making the new editorial value the transparent three-way budget/guest-capacity comparison, and avoid reusing the same Bayt Baabdat hero image/sequence. If the visual assets do not make the comparison distinct, do not pretend a new cover alone makes it new content.
+
+**Music:** this is a carousel, so no music change is required by this brief. For any Reel in the experiment, retain the already-approved track and exact timing unless Kamel gives permission to change it; independently verify the existing commercial licence and playback before claiming cleared. Never substitute a trending track on the assumption it is licensed.
+
+## Production-rule check — 7 December Byblos draft
+The currently logged 7 Dec discovery-byblos Reel remains status “scheduled” in posts/log.json. Its caption file contains a Lebanese Arabic caption block, conflicting with PLAYBOOK.md's explicit English-only rule. Claude must follow PLAYBOOK.md and reconcile this draft under its normal production process before treating it as compliant. This advisory does not edit the caption, change the log, move the post, unhold it, republish it or override the existing scheduled publishing rule. Confirm actual publication status independently; do not infer it from the scheduled log entry.
+
+## Experiment execution and evidence
+Apply the existing 14-day test to the already scheduled feed slots, not by increasing volume. For each post, preserve a dated 24h and 72h snapshot when authorised Insights are available. Compare equivalent formats at equal post age. Track actual views, reach, non-follower reach, average watch time, shares, saves, profile visits and attributable follows only when the platform returns them. Missing/null values remain unknown. Separate organic posts from accepted Collab posts; a tag or invitation is not an accepted collaboration. At the end of the experiment, report verified results against the pre-set targets and make one evidence-backed adjustment at most. Do not claim success from publishing consistency or lifetime views alone.
+
+## Boundaries
+This authorises the controlled experiment only. ChatGPT remains advisory, never publisher. Update this file only. Do not edit PLAYBOOK.md, posts/log.json, captions, sources, images, videos, schedules, workflows, scripts, approvals or account settings. Do not dispatch workflows, create posts or publish. Preserve Claude's daily 19:24 Beirut publishing task and every existing hold, Drop, fact-check and music-permission rule.
