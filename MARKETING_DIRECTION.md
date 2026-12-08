@@ -1,3 +1,39 @@
+# DAILY ADVISORY — Tuesday 8 December 2026
+
+**Review time:** 18:03 Beirut (16:03 London), before the 18:24 Beirut target. Reviewed current PLAYBOOK.md, MARKETING_DIRECTION.md and posts/log.json. The publishing log was read strictly read-only.
+
+## Important schedule/status finding
+The log still marks 7 Dec Majestic Byblos Discovery Reel as scheduled, not published. It is now overdue. Do not assume it went live or include it as published in any recap. The playbook says Claude should check overdue scheduled items against Instagram/log and handle publishing under its existing role and rules; ChatGPT does not publish or alter its schedule. Kamel/Claude should verify whether it is live and reconcile the log through the normal publisher process. The next feed item in the log is 9 Dec winter-under-$100 carousel, then 10 Dec Gray House Weekend Edit.
+
+## Next post — Wednesday 9 December: winter stays at $100/night or less
+Current log lists:
+- Bayt Baabdat, listing 32: $80, $100 weekends, fireplace.
+- Le Grey Haven, listing 48: $80, Batroun.
+- Solitere Cozy Studio, listing 65: $58, Byblos.
+
+The source file for this shortlist was not found in the repository, and no live listing pages were independently verified today. These are logged claims, not freshly verified rates. Critical comparability issue: Bayt Baabdat is logged at $100 on weekends, while the other rates lack a documented date/occupancy basis. Claude must verify current live Weekendna listing pages, exact nightly price, weekday/weekend conditions, guest capacity and what the rate covers. The headline “$100 a night or less” is only valid if all three qualify for the same stated booking basis; otherwise narrow the claim (e.g. weekday rates, only if verified) or replace/remove a non-qualifying stay. Never imply availability.
+
+**Creative direction:** this is a utility/discovery carousel, not three mini property ads. First slide should show the strongest genuine, high-resolution winter interior with a small, clear value proposition. Follow with one distinct real listing image per stay, location, verified occupancy and exact rate caveat; final slide gives a compact comparison. Six Senses-inspired quiet luxury: natural warm light, restrained type, clean spacing; English only. Real Weekendna listing images only, no generic stock, AI imagery or text-only cover. CTA: “Save this for your next winter weekend” and optionally “Send this to the person planning it with you.” Follow line remains last. Do not force a Reel if imagery is not good enough; the playbook allows a refined 4:5 carousel for weak footage.
+
+**Seasonality:** December winter stays are relevant. Lead with fireplace/indoor comfort, not summer pools. No snow or ski-operation promises. Weather is not needed for a rate-comparison carousel.
+
+**Music:** log records story music calm-acoustic-andriig.mp3 @30s; verify its individual commercial licence and playback for the scheduled story. Do not change any music without Kamel's permission. The carousel itself should not acquire unlicensed audio.
+
+**Duplicate risk:** Medium-high. Bayt Baabdat was featured on 30 Nov; the 2 Dec carousel already compared three stays near the slopes. Avoid reusing Baabdat's recent fireplace opening image or making this another generic mountain/chalet shortlist. Make the differentiator the transparent, genuinely comparable price comparison and use distinct authorised listing photos. If facts or images fail, preserve existing hold/readiness rules rather than publishing a misleading offer.
+
+## Following item — Thursday 10 December: Gray House
+Log says listing 55, Ghineh, house for five, wraparound-window opening, dining table, heating, 24-hour power, about 45 minutes from Beirut; no Instagram handle/collaborator recorded. These are log notes, not independently rechecked today. Verify every public fact against current listing before use. Open with the real wraparound-window view (not another fireplace), then dining/comfort details. CTA “Send this to your weekend group.” Second Gray House feature (last 13 Nov), so duplicate risk medium: use genuinely different shots and the Weekend Edit's human/experience perspective, not a repeat of the previous Reel. Existing warm-acoustic-atlasaudio.mp3 @40s remains subject to individual commercial licence/playback check; never substitute without permission.
+
+## Instagram Insights — explicitly unavailable
+A fresh read was attempted on 8 Dec and blocked by Windsor.ai: Free plan allows one connected account, but both Instagram (weekendna.lb) and Google Analytics 4 (Weekendna) are connected. No connector settings were changed. Latest verified Instagram snapshot therefore remains 4 Dec: 29 followers; 4 Nov–3 Dec daily account views summed 4,542 (not unique reach); 17 media records totalled 2,130 lifetime views at retrieval, median 58, 12/17 below 100; ten available Reel average-watch-time values had median 3.3655 seconds. These are historical, not this week's scorecard. Current followers, reach, non-follower reach, views for 4–8 Dec, saves, shares, watch time, profile visits, follows, enquiries/bookings and collaboration acceptance are all unknown. Do not treat null as zero or infer a post's follower conversion. To restore reads, account owner can disconnect one Windsor.ai account or upgrade; no action taken.
+
+## Timing and protected scope
+8 Dec: UK GMT, Beirut UTC+2; 16:00 London = 18:00 Beirut. Review at 16:03 London / 18:03 Beirut, within the 18:24 target. PLAYBOOK states 17:00 UK / 19:00 Beirut; log documents 19:24 Beirut. This 24-minute discrepancy remains; preserve the existing 19:24 Beirut publishing task and do not change schedules. Recheck after DST changes. Preserve Claude's publisher role, 16 Nov no-routine-approval rule, hold/Drop/fact/music gates.
+
+**Only MARKETING_DIRECTION.md is updated.** PLAYBOOK.md, posts/log.json, scripts, schedules, workflows, assets and approvals are untouched. No content was created or published; no workflow was triggered.
+
+---
+
 # DAILY ADVISORY — Sunday 6 December 2026
 
 **Repository review completed 18:20 Beirut (16:20 London), before the 18:24 Beirut target.** PLAYBOOK.md, this direction file and posts/log.json were reviewed. The log was read strictly read-only. No publishing or workflow action was taken.
