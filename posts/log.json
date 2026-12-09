@@ -1009,14 +1009,15 @@
       ],
       "instagram": null,
       "date": "2026-12-09",
-      "status": "scheduled",
-      "story_status": "scheduled",
+      "status": "published",
+      "story_status": "published",
       "kind": "pure",
       "track": "shortlist",
       "season": "winter",
       "story_video": "story.mp4",
       "story_music": "calm-acoustic-andriig.mp3 @30s",
-      "note": "Wed 9 Dec shortlist carousel (weekly task 6 Dec): Bayt Baabdat ($80, $100 weekends, fireplace), Le Grey Haven ($80, Batroun), Solitere Cozy Studio ($58, Byblos). No collaborator/tags (roundup). Interior photos only, no pool. CTA save + send to the group chat. Built by tools/examples/make_week_dec07_13.py."
+      "note": "Wed 9 Dec shortlist carousel (weekly task 6 Dec): Bayt Baabdat ($80, $100 weekends, fireplace), Le Grey Haven ($80, Batroun), Solitere Cozy Studio ($58, Byblos). No collaborator/tags (roundup). Interior photos only, no pool. CTA save + send to the group chat. Built by tools/examples/make_week_dec07_13.py.",
+      "permalink": "https://www.instagram.com/p/DgvFWH3FRNd/"
     },
     {
       "folder": "2026-12-weekend-edit-gray",
