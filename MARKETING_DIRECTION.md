@@ -691,3 +691,41 @@ Apply the existing 14-day test to the already scheduled feed slots, not by incre
 
 ## Boundaries
 This authorises the controlled experiment only. ChatGPT remains advisory, never publisher. Update this file only. Do not edit PLAYBOOK.md, posts/log.json, captions, sources, images, videos, schedules, workflows, scripts, approvals or account settings. Do not dispatch workflows, create posts or publish. Preserve Claude's daily 19:24 Beirut publishing task and every existing hold, Drop, fact-check and music-permission rule.
+
+
+---
+
+# DAILY ADVISORY — Wednesday 9 December 2026
+
+**Review completed 18:27 Beirut (16:27 London)** — three minutes after the preferred 18:24 cutoff, but before today's 19:24 Beirut publishing time. Reviewed PLAYBOOK.md, this file and posts/log.json; the log was read-only.
+
+## Today's scheduled feed item — Winter Under $100 carousel
+
+The log still marks today's carousel as scheduled, not published. Caption claims:
+- Bayt Baabdat: $80/night, $100 weekends; 2 bedrooms/up to 5; fireplace, garden, barbecue; 15 min from Beirut.
+- Le Grey Haven: $80/night; 2 bedrooms/up to 4; sea/mountain view, heating, full kitchen; 45 min from Beirut.
+- Solitere Cozy Studio: $58/night; 25 m², queen bed, kitchenette, heating; 2 guests; 35 min from Beirut.
+
+**Fact gate is not cleared:** no sources.txt exists in this folder and current live listing rates/details were not independently verified. Claude must check all three live Weekendna listings for nightly rates, weekday/weekend conditions, occupancy, inclusions, amenities and travel times. “$100 a night or less” is defensible only if all three qualify on the same stated price basis. Otherwise correct the comparison or remove the non-qualifying stay. Do not imply availability.
+
+**Creative:** keep the practical comparison carousel. Use the strongest authentic, high-resolution winter interior as cover, with the value promise immediately readable; give each stay a distinct real listing photo and concise verified location/capacity/rate details. Six Senses-inspired quiet luxury: natural warm light, restrained English typography, generous spacing. I have not inspected the five image assets and cannot name the strongest; Claude should inspect all five before choosing. Do not use stock, AI or generic imagery. CTA: “Save this for your next winter weekend”; retain a group-chat share prompt only if the comparison genuinely merits it. Keep follow line last.
+
+**Seasonality:** December winter interiors/heating/fireplace are appropriate. No summer swimming imagery, unverified snow, weather or ski-operation claims. Carousel needs no added music. Keep the scheduled story track unchanged and only use it under its verified commercial licence.
+
+**Duplicate risk: medium-high.** Bayt Baabdat was featured 30 Nov and a near-the-slopes shortlist ran 2 Dec. Avoid the recent Baabdat fireplace hero/sequence. The distinct editorial value must be a genuinely comparable budget/guest-capacity comparison with fresh authorised photos.
+
+## Next scheduled feed item — 10 December: The Gray House
+
+Caption claims Ghineh, 45 min from Beirut; 220 m² private house; 3 balconies with valley-to-sea views; dining table, full kitchen, heating and all-day power; 2 bedrooms/2 bathrooms, up to 5 guests; $130/night (~$26 each at five). These were not independently rechecked against the live listing today. Claude must verify rate, capacity, area, amenities and especially “power all day” before publication.
+
+Open on the genuine wraparound-window/valley-to-sea view, then dining table and distinct comfort details. Avoid another fireplace montage. Quiet-luxury grade, sparse type, immediate payoff, no logo intro. CTA: “Send this to your weekend group.” Medium duplicate risk: Gray House last featured 13 Nov; the new view-led experience must be materially different. No handle/collaborator is recorded, so do not imply a Collab. Retain warm-acoustic-atlasaudio.mp3 @40s only with verified commercial licence/playback; never substitute music without Kamel's permission.
+
+## Instagram Insights — unavailable
+
+Fresh Windsor.ai reads were attempted today and blocked: the Free plan permits one connected account, but Instagram (weekendna.lb) and Google Analytics 4 (Weekendna) are both connected. No settings changed. Latest verified snapshot remains 4 Dec: 29 followers; 4 Nov–3 Dec daily account views sum to 4,542 (not unique reach); 17 media had median 58 lifetime views at retrieval, 12/17 below 100; median average watch time across ten Reels was 3.3655 seconds. These are historical, not current-week metrics. Current followers, reach, non-follower reach, saves, shares, watch time, profile visits, follows, enquiries/bookings and collaboration acceptance remain unknown, not zero.
+
+## Timing and scope
+
+UK GMT / Beirut UTC+2 today. The actual advisory automation is scheduled 15:30 Europe/London, not the 16:00 stated in the task brief; that is 17:30 Beirut and leaves 54 minutes before the 18:24 target. This run finished at 18:27 Beirut. PLAYBOOK says 17:00 UK / 19:00 Beirut, while the log and established Claude task specify 19:24 Beirut (17:24 UK). Preserve Claude's existing 19:24 Beirut publishing task and all hold, Drop, fact and music rules. No schedules changed.
+
+Only MARKETING_DIRECTION.md is updated. PLAYBOOK.md, posts/log.json, scripts, schedules, workflows, assets, captions and approvals remain untouched. No posts created/published; no workflow triggered.
