@@ -1028,13 +1028,14 @@
       ],
       "instagram": null,
       "date": "2026-12-10",
-      "status": "scheduled",
+      "status": "published",
       "video": "reel.mp4",
       "kind": "pure",
       "track": "weekend-edit",
       "season": "winter",
       "music": "warm-acoustic-atlasaudio.mp3 @40s",
-      "note": "Thu 10 Dec THE WEEKEND EDIT (weekly task 6 Dec). Forecast 6 Dec: snow/rain Sun-Tue, then dry and partly cloudy Fri-Sun (no weather claim in caption). Pick: views + a house for 5 in Ghineh, 45 min from Beirut, heating and 24h power. Second item for Gray House (last 13 Nov Reel); new angle (Weekend Edit, wraparound-window opening, dining table, heating), different shots. No Instagram handle on file, so no collaborator. Save end card, Follow last. 19 s. | 10 Dec 2026 (daily task): live listing 55 does not mention 24h power/electricity (amenities: heating, AC). Removed the 'Heating and power all day' shot from reel.mp4 (ffmpeg cut, ~16.5 s, music kept) and reel-remotion.json; caption now says 'heating and air conditioning'."
+      "note": "Thu 10 Dec THE WEEKEND EDIT (weekly task 6 Dec). Forecast 6 Dec: snow/rain Sun-Tue, then dry and partly cloudy Fri-Sun (no weather claim in caption). Pick: views + a house for 5 in Ghineh, 45 min from Beirut, heating and 24h power. Second item for Gray House (last 13 Nov Reel); new angle (Weekend Edit, wraparound-window opening, dining table, heating), different shots. No Instagram handle on file, so no collaborator. Save end card, Follow last. 19 s. | 10 Dec 2026 (daily task): live listing 55 does not mention 24h power/electricity (amenities: heating, AC). Removed the 'Heating and power all day' shot from reel.mp4 (ffmpeg cut, ~16.5 s, music kept) and reel-remotion.json; caption now says 'heating and air conditioning'.",
+      "permalink": "https://www.instagram.com/reel/Dgxp7MxKYDD/"
     },
     {
       "folder": "2026-12-stories-12",
