@@ -3,19 +3,67 @@
  "musicStart": 40,
  "bpm": 148,
  "shots": [
-  {"photo": "photos/gray/55-09.webp", "seconds": 2.73, "move": "zoom_in", "fx": 0.55,
-   "text": {"type": "hook", "en": "Wake up above the valleys, 45 min from Beirut"}},
-  {"photo": "photos/gray/55-08.webp", "seconds": 2.73, "move": "pan_right", "fx": 0.6,
-   "text": {"type": "title", "name": "The Gray House", "pill": "Ghineh · 45 min from Beirut"}},
-  {"photo": "photos/gray/55-10.webp", "seconds": 2.73, "move": "zoom_out", "fx": 0.7,
-   "text": {"type": "fact", "en": "3 private balconies, sea and mountain views"}},
-  {"photo": "photos/gray/55-06.webp", "seconds": 2.73, "move": "pan_left",
-   "text": {"type": "fact", "en": "One long table and a full kitchen"}},
-  {"photo": "photos/gray/55-04.webp", "seconds": 2.73, "move": "zoom_in",
-   "text": {"type": "fact", "en": "Heating and power all day"}},
-  {"photo": "photos/gray/55-01.webp", "seconds": 2.73, "move": "pan_up",
-   "text": {"type": "room", "name": "220 m², all yours", "en": "2 bedrooms, 2 bathrooms, up to 5 guests", "price": "$130 / night"}},
-  {"photo": "photos/gray/55-09.webp", "seconds": 4.35, "move": "zoom_out", "fx": 0.5,
-   "text": {"type": "end", "name": "The Gray House", "price": "From $130 / night"}}
+  {
+   "photo": "photos/gray/55-09.webp",
+   "seconds": 2.73,
+   "move": "zoom_in",
+   "fx": 0.55,
+   "text": {
+    "type": "hook",
+    "en": "Wake up above the valleys, 45 min from Beirut"
+   }
+  },
+  {
+   "photo": "photos/gray/55-08.webp",
+   "seconds": 2.73,
+   "move": "pan_right",
+   "fx": 0.6,
+   "text": {
+    "type": "title",
+    "name": "The Gray House",
+    "pill": "Ghineh · 45 min from Beirut"
+   }
+  },
+  {
+   "photo": "photos/gray/55-10.webp",
+   "seconds": 2.73,
+   "move": "zoom_out",
+   "fx": 0.7,
+   "text": {
+    "type": "fact",
+    "en": "3 private balconies, sea and mountain views"
+   }
+  },
+  {
+   "photo": "photos/gray/55-06.webp",
+   "seconds": 2.73,
+   "move": "pan_left",
+   "text": {
+    "type": "fact",
+    "en": "One long table and a full kitchen"
+   }
+  },
+  {
+   "photo": "photos/gray/55-01.webp",
+   "seconds": 2.73,
+   "move": "pan_up",
+   "text": {
+    "type": "room",
+    "name": "220 m², all yours",
+    "en": "2 bedrooms, 2 bathrooms, up to 5 guests",
+    "price": "$130 / night"
+   }
+  },
+  {
+   "photo": "photos/gray/55-09.webp",
+   "seconds": 4.35,
+   "move": "zoom_out",
+   "fx": 0.5,
+   "text": {
+    "type": "end",
+    "name": "The Gray House",
+    "price": "From $130 / night"
+   }
+  }
  ]
 }
