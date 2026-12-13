@@ -38,5 +38,33 @@
   "2026-11-gray-house": {
     "date": "",
     "reel_date": "2026-11-13"
+  },
+  "2026-12-discovery-bqaa-kafra": {
+    "date": "2026-12-14",
+    "reel_date": null
+  },
+  "2026-12-stories-15": {
+    "date": "2026-12-15",
+    "reel_date": null
+  },
+  "2026-12-christmas-weekend": {
+    "date": "2026-12-16",
+    "reel_date": null
+  },
+  "2026-12-weekend-edit-kaslik": {
+    "date": "2026-12-17",
+    "reel_date": null
+  },
+  "2026-12-ghosta-christmas": {
+    "date": "2026-12-18",
+    "reel_date": null
+  },
+  "2026-12-stories-19": {
+    "date": "2026-12-19",
+    "reel_date": null
+  },
+  "2026-12-stories-20": {
+    "date": "2026-12-20",
+    "reel_date": null
   }
 }
