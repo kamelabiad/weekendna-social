@@ -1,0 +1,82 @@
+{
+ "music": "music/warm-acoustic-atlasaudio.mp3",
+ "musicStart": 0,
+ "bpm": 148,
+ "shots": [
+  {
+   "photo": "photos/kaslik/62-12.webp",
+   "seconds": 2.73,
+   "move": "zoom_in",
+   "fx": 0.42,
+   "fy": 0.5,
+   "text": {
+    "type": "hook",
+    "en": "Sunny weekend ahead? Spend it over Jounieh bay"
+   },
+   "framed": true
+  },
+  {
+   "photo": "photos/kaslik/62-03.webp",
+   "seconds": 2.73,
+   "move": "pan_right",
+   "fx": 0.7,
+   "text": {
+    "type": "title",
+    "name": "Haret Sakher",
+    "pill": "The Weekend Edit · 40 min from Beirut"
+   }
+  },
+  {
+   "photo": "photos/kaslik/62-11.webp",
+   "seconds": 2.73,
+   "move": "zoom_out",
+   "text": {
+    "type": "fact",
+    "en": "A balcony with sea views over the bay"
+   }
+  },
+  {
+   "photo": "photos/kaslik/62-01.webp",
+   "seconds": 2.73,
+   "move": "pan_left",
+   "fx": 0.4,
+   "text": {
+    "type": "fact",
+    "en": "A living room that looks at the mountains"
+   }
+  },
+  {
+   "photo": "photos/kaslik/62-08.webp",
+   "seconds": 2.73,
+   "move": "zoom_in",
+   "fx": 0.5,
+   "text": {
+    "type": "room",
+    "name": "70 m² chalet",
+    "en": "1 bedroom, up to 3 guests, power 24/7",
+    "price": "$65 / night"
+   }
+  },
+  {
+   "photo": "photos/kaslik/62-14.webp",
+   "seconds": 2.73,
+   "move": "pan_right",
+   "fx": 0.55,
+   "text": {
+    "type": "fact",
+    "en": "A 10-minute walk to the Jounieh–Harissa Téléférique"
+   },
+   "framed": true
+  },
+  {
+   "photo": "photos/kaslik/62-12.webp",
+   "seconds": 4.95,
+   "move": "zoom_out",
+   "text": {
+    "type": "end",
+    "name": "70 m² chalet in Haret Sakher",
+    "price": "$65 / night"
+   }
+  }
+ ]
+}

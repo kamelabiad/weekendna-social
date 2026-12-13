@@ -1,0 +1,71 @@
+{
+ "music": "music/oud-alexmorgan.mp3",
+ "musicStart": 40,
+ "bpm": 129,
+ "shots": [
+  {
+   "photo": "photos/hanna/70-01.webp",
+   "seconds": 2.626,
+   "move": "zoom_in",
+   "fx": 0.62,
+   "fy": 0.55,
+   "text": {
+    "type": "hook",
+    "en": "A stone house in Saint Charbel’s village"
+   }
+  },
+  {
+   "photo": "photos/hanna/70-03.webp",
+   "seconds": 2.626,
+   "move": "pan_left",
+   "fx": 0.75,
+   "text": {
+    "type": "title",
+    "name": "Bqaa Kafra",
+    "pill": "Bcharre · 110 min from Beirut"
+   }
+  },
+  {
+   "photo": "photos/hanna/70-04.webp",
+   "seconds": 2.626,
+   "move": "zoom_out",
+   "fx": 0.45,
+   "text": {
+    "type": "fact",
+    "en": "A fireplace inside, a garden and a terrace outside"
+   }
+  },
+  {
+   "photo": "photos/hanna/70-05.webp",
+   "seconds": 2.626,
+   "move": "pan_right",
+   "fx": 0.3,
+   "text": {
+    "type": "room",
+    "name": "Beit Hanna",
+    "en": "2 bedrooms, 2 bathrooms, up to 8 guests",
+    "price": "$200 / night"
+   }
+  },
+  {
+   "photo": "photos/hanna/70-02.webp",
+   "seconds": 2.626,
+   "move": "pan_up",
+   "text": {
+    "type": "fact",
+    "en": "Saint Charbel was born in this village in 1828"
+   }
+  },
+  {
+   "photo": "photos/hanna/70-01.webp",
+   "seconds": 4.95,
+   "move": "zoom_out",
+   "fx": 0.62,
+   "text": {
+    "type": "end",
+    "name": "Beit Hanna",
+    "price": "$200 / night"
+   }
+  }
+ ]
+}

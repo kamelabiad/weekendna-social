@@ -1,0 +1,80 @@
+{
+ "music": "music/calm-acoustic-andriig.mp3",
+ "musicStart": 20,
+ "bpm": 123,
+ "shots": [
+  {
+   "photo": "photos/ghosta/37-14.webp",
+   "seconds": 2.74,
+   "move": "zoom_in",
+   "fx": 0.45,
+   "text": {
+    "type": "hook",
+    "en": "Christmas with all 12 of you, 25 min from Beirut"
+   }
+  },
+  {
+   "photo": "photos/ghosta/37-33.webp",
+   "seconds": 2.74,
+   "move": "pan_right",
+   "text": {
+    "type": "title",
+    "name": "Ghosta",
+    "pill": "Keserwan · 800 m up"
+   },
+   "framed": true
+  },
+  {
+   "photo": "photos/ghosta/37-17.webp",
+   "seconds": 2.74,
+   "move": "pan_left",
+   "fx": 0.55,
+   "text": {
+    "type": "fact",
+    "en": "400 m² of space, so nobody fights for a seat"
+   }
+  },
+  {
+   "photo": "photos/ghosta/37-03.webp",
+   "seconds": 2.74,
+   "move": "zoom_out",
+   "fx": 0.5,
+   "text": {
+    "type": "fact",
+    "en": "Tawleh after lunch"
+   }
+  },
+  {
+   "photo": "photos/ghosta/37-01.webp",
+   "seconds": 2.74,
+   "move": "pan_right",
+   "fx": 0.5,
+   "text": {
+    "type": "room",
+    "name": "Ghosta Guest House",
+    "en": "5 bedrooms, 7 beds, 3 bathrooms, up to 12",
+    "price": "$220 / night"
+   }
+  },
+  {
+   "photo": "photos/ghosta/37-26.webp",
+   "seconds": 2.74,
+   "move": "zoom_in",
+   "fx": 0.5,
+   "text": {
+    "type": "fact",
+    "en": "At night: a 180° view from Beirut to Byblos"
+   }
+  },
+  {
+   "photo": "photos/ghosta/37-14.webp",
+   "seconds": 4.95,
+   "move": "zoom_out",
+   "text": {
+    "type": "end",
+    "name": "Ghosta Guest House",
+    "price": "$220 / night"
+   }
+  }
+ ]
+}
