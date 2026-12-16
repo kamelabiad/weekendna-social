@@ -1103,14 +1103,15 @@
       ],
       "instagram": null,
       "date": "2026-12-16",
-      "status": "scheduled",
-      "story_status": "scheduled",
+      "status": "published",
+      "story_status": "published",
       "kind": "pure",
       "track": "shortlist",
       "season": "winter",
       "story_video": "story.mp4",
       "story_music": "lounge-aurec.mp3 @60s",
-      "note": "Weekly task 13 Dec 2026. Wed 16 Dec Christmas shortlist carousel (themed post 9 days before Christmas; follows up the 13 Dec story question MOUNTAIN, CITY or SEA): Acampar Big Hut 40 ($100, fireplace, near the slopes, Faraya), Solitere Flat 68 ($165, Byblos, sea-view balcony), Aqualand Deluxe Sea View 24 ($180, spa bath + sea-view terrace, no swimming). No collaborator/tags (roundup). CTA save + send to the group chat. Built by tools/examples/make_week_dec14_20.py."
+      "note": "Weekly task 13 Dec 2026. Wed 16 Dec Christmas shortlist carousel (themed post 9 days before Christmas; follows up the 13 Dec story question MOUNTAIN, CITY or SEA): Acampar Big Hut 40 ($100, fireplace, near the slopes, Faraya), Solitere Flat 68 ($165, Byblos, sea-view balcony), Aqualand Deluxe Sea View 24 ($180, spa bath + sea-view terrace, no swimming). No collaborator/tags (roundup). CTA save + send to the group chat. Built by tools/examples/make_week_dec14_20.py.",
+      "permalink": "https://www.instagram.com/p/DhBGj85n2oo/"
     },
     {
       "folder": "2026-12-weekend-edit-kaslik",
