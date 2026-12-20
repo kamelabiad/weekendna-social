@@ -1,0 +1,81 @@
+{
+ "music": "music/warm-acoustic-atlasaudio.mp3",
+ "musicStart": 40,
+ "bpm": 100,
+ "shots": [
+  {
+   "photo": "photos/l21/21-01.webp",
+   "seconds": 2.7,
+   "move": "zoom_in",
+   "text": {
+    "type": "hook",
+    "en": "Engaged this Christmas? Start with the venue"
+   },
+   "fx": 0.5,
+   "fy": 0.45
+  },
+  {
+   "photo": "photos/l21/21-02.webp",
+   "seconds": 2.7,
+   "move": "pan_left",
+   "text": {
+    "type": "title",
+    "name": "Domaine du Karst",
+    "pill": "Batroun · weddings up to 300"
+   },
+   "fx": 0.7
+  },
+  {
+   "photo": "photos/karst/wedding-crop.jpg",
+   "seconds": 2.7,
+   "move": "zoom_out",
+   "text": {
+    "type": "fact",
+    "en": "Dance under the lights until 4 am"
+   },
+   "framed": true
+  },
+  {
+   "photo": "photos/l21/21-03.webp",
+   "seconds": 2.7,
+   "move": "zoom_in",
+   "text": {
+    "type": "fact",
+    "en": "200 seated, 300 standing, the ceremony on site"
+   },
+   "framed": true
+  },
+  {
+   "photo": "photos/l21/21-01.webp",
+   "seconds": 2.7,
+   "move": "pan_down",
+   "text": {
+    "type": "fact",
+    "en": "A terrace with a 180° view of Sannine and Beirut"
+   },
+   "fx": 0.5,
+   "fy": 0.25
+  },
+  {
+   "photo": "photos/l21/21-02.webp",
+   "seconds": 2.7,
+   "move": "pan_right",
+   "text": {
+    "type": "fact",
+    "en": "5 rooms with their own bathrooms, and a bridal suite"
+   },
+   "fx": 0.25
+  },
+  {
+   "photo": "photos/karst/wedding-crop.jpg",
+   "seconds": 5.1,
+   "move": "zoom_out",
+   "text": {
+    "type": "end",
+    "name": "Domaine du Karst",
+    "price": "Weddings up to 300 guests"
+   },
+   "framed": true
+  }
+ ]
+}

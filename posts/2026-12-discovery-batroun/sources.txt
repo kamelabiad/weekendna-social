@@ -1,0 +1,8 @@
+Checked 20 Dec 2026 (weekly task).
+Listing 31 (api.weekendna.com/api/v1/listings/grandpa-s-apartment-in-batroun-city-center-31): Batroun city center, 3 bedrooms, 4 beds, 1 bathroom, up to 9 guests, terrace, full kitchen, $120/night, 45 min from Beirut.
+Listing 48 (le-grey-apartments-haven-batroun-48): 2 bedrooms, up to 4, sea view + mountain view, heating, AC, full kitchen, $80/night, 45 min; "close to pubs, restaurants, the beach".
+Batroun sights:
+- https://lcf.lau.edu.lb/images/phoenician-batroun.pdf (LAU): "The 225 meters long solid sandstone Phoenician sea wall is situated just south of the old port"; "the restored sandstone 19th century souks are still in use".
+- https://en.wikipedia.org/wiki/Batroun: lists Phoenician Sea Wall and Historic Souk.
+Not used: St Stephen's Cathedral date (1896 on Wikipedia vs "early 1900's" at LAU: sources disagree); "one of the oldest continuously inhabited cities" (one source only).
+Weather: Met Office Beirut, 20 Dec: sunny Sun 20 - Sat 26 Dec, 18-26 C. Not claimed on screen.

@@ -1,0 +1,82 @@
+{
+ "music": "music/lounge-aurec.mp3",
+ "musicStart": 20,
+ "bpm": 99,
+ "shots": [
+  {
+   "photo": "photos/l65/65-13.webp",
+   "seconds": 2.724,
+   "move": "zoom_in",
+   "text": {
+    "type": "hook",
+    "en": "Christmas weekend for two, above Byblos"
+   },
+   "fy": 0.5
+  },
+  {
+   "photo": "photos/l65/65-14.webp",
+   "seconds": 2.724,
+   "move": "pan_left",
+   "text": {
+    "type": "title",
+    "name": "Solitere Suites",
+    "pill": "Byblos · 35 min from Beirut"
+   },
+   "fx": 0.5
+  },
+  {
+   "photo": "photos/l66/66-10.webp",
+   "seconds": 2.724,
+   "move": "zoom_out",
+   "text": {
+    "type": "fact",
+    "en": "Coffee on the terrace, the sea on the horizon"
+   },
+   "framed": true
+  },
+  {
+   "photo": "photos/l65/65-05.webp",
+   "seconds": 2.724,
+   "move": "pan_right",
+   "text": {
+    "type": "room",
+    "name": "Cozy Studio",
+    "en": "25 m², queen bed, kitchenette",
+    "price": "$58 / night"
+   },
+   "fx": 0.5
+  },
+  {
+   "photo": "photos/l66/66-02.webp",
+   "seconds": 2.724,
+   "move": "pan_left",
+   "text": {
+    "type": "room",
+    "name": "King Studio",
+    "en": "30 m², king or twin beds, a lounge corner",
+    "price": "$90 / night"
+   },
+   "fx": 0.5
+  },
+  {
+   "photo": "photos/l65/65-08.webp",
+   "seconds": 2.724,
+   "move": "zoom_in",
+   "text": {
+    "type": "fact",
+    "en": "Heating, free parking, a panoramic view"
+   },
+   "fx": 0.5
+  },
+  {
+   "photo": "photos/l65/65-13.webp",
+   "seconds": 5.15,
+   "move": "zoom_out",
+   "text": {
+    "type": "end",
+    "name": "Solitere Suites",
+    "price": "From $58 / night"
+   }
+  }
+ ]
+}

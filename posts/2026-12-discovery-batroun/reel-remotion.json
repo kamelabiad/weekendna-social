@@ -1,0 +1,82 @@
+{
+ "music": "music/oud-alexmorgan.mp3",
+ "musicStart": 60,
+ "bpm": 129,
+ "shots": [
+  {
+   "photo": "photos/l31/31-02.webp",
+   "seconds": 2.626,
+   "move": "zoom_in",
+   "text": {
+    "type": "hook",
+    "en": "An old sea town, 45 min from Beirut"
+   },
+   "fx": 0.55,
+   "fy": 0.5
+  },
+  {
+   "photo": "photos/l48/48-07.webp",
+   "seconds": 2.626,
+   "move": "pan_up",
+   "text": {
+    "type": "title",
+    "name": "Batroun",
+    "pill": "North Lebanon · 45 min from Beirut"
+   }
+  },
+  {
+   "photo": "photos/l31/31-01.webp",
+   "seconds": 2.626,
+   "move": "pan_left",
+   "text": {
+    "type": "fact",
+    "en": "A 225 m Phoenician sea wall by the old port"
+   },
+   "fx": 0.6
+  },
+  {
+   "photo": "photos/l48/48-03.webp",
+   "seconds": 2.626,
+   "move": "zoom_out",
+   "text": {
+    "type": "fact",
+    "en": "19th-century stone souks, still in use"
+   }
+  },
+  {
+   "photo": "photos/l31/31-05.webp",
+   "seconds": 2.626,
+   "move": "pan_right",
+   "text": {
+    "type": "room",
+    "name": "Grandpa's Apartment",
+    "en": "3 bedrooms and a terrace, up to 9 guests",
+    "price": "$120 / night"
+   },
+   "fx": 0.4
+  },
+  {
+   "photo": "photos/l48/48-05.webp",
+   "seconds": 2.626,
+   "move": "zoom_in",
+   "text": {
+    "type": "room",
+    "name": "Le Grey Haven",
+    "en": "2 bedrooms, sea and mountain view, up to 4",
+    "price": "$80 / night"
+   },
+   "fx": 0.45
+  },
+  {
+   "photo": "photos/l31/31-02.webp",
+   "seconds": 4.95,
+   "move": "zoom_out",
+   "text": {
+    "type": "end",
+    "name": "Batroun",
+    "price": "From $80 / night"
+   },
+   "fx": 0.55
+  }
+ ]
+}
