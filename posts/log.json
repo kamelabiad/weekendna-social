@@ -1320,6 +1320,34 @@
       "pinned": true,
       "music": "baked into the video (warm acoustic + sound effects); do not change",
       "note": "PINNED: Kamel asked on 25 Dec 2026 for this Reel on Sun 27 Dec at the normal daily time, as a collab with @acamparfaraya (an exception to the stories-only Sunday). Do not move, redesign or re-caption. The Sun story (2026-12-stories-27) still goes out."
+    },
+    {
+      "folder": "2026-12-poster-get-me-out",
+      "type": "photo",
+      "owner": "Weekendna (Get me out of here poster)",
+      "date": "2026-12-29",
+      "status": "scheduled",
+      "story_status": "scheduled",
+      "kind": "brand",
+      "season": "winter",
+      "pinned": true,
+      "note": "PINNED: Kamel's own poster, scheduled at his request on 25 Dec 2026. Single feed photo (type photo, photo.jpg) plus story.jpg. Do not move, redesign or re-caption. "
+    },
+    {
+      "folder": "2026-12-poster-phare-du-nord",
+      "type": "photo",
+      "owner": "Phare du Nord (wedding venue poster)",
+      "listing_ids": [
+        49
+      ],
+      "instagram": "pharedunord",
+      "date": "2026-12-30",
+      "status": "scheduled",
+      "story_status": "scheduled",
+      "kind": "collab",
+      "season": "wedding, any season",
+      "pinned": true,
+      "note": "PINNED: Kamel's own poster, scheduled at his request on 25 Dec 2026. Single feed photo (type photo, photo.jpg) plus story.jpg. Do not move, redesign or re-caption. Uses the venue's own photo and name; Kamel was told to get their OK first. If he says they refused, set to hold."
     }
   ],
   "owners_without_instagram": [

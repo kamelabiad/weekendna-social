@@ -68,6 +68,14 @@ def carousel(folder, collab):
     if collab: d["collaborators"] = json.dumps([collab])
     return publish(call(f"{IG}/media", d)["id"])
 
+def photo(folder, collab):
+    """Single feed photo: posts/<folder>/photo.jpg (JPEG, 4:5 to 1.91:1, max 8 MB)."""
+    cap = caption_of(folder)
+    if already_posted(cap, "FEED"): return "already on Instagram"
+    d = {"image_url": f"{RAW}/{folder}/photo.jpg", "caption": cap}
+    if collab: d["collaborators"] = json.dumps([collab])
+    return publish(call(f"{IG}/media", d)["id"])
+
 def reel(folder, video, collab, caption, to_feed):
     if already_posted(caption, "REELS"): return "already on Instagram"
     d = {"media_type": "REELS", "video_url": f"{RAW}/{folder}/{video}", "caption": caption, "share_to_feed": "true" if to_feed else "false",
@@ -127,7 +135,7 @@ for p in log["posts"]:
         continue
     jobs = []
     if p.get("date") == TODAY and p.get("status") == "scheduled":
-        jobs.append(("post", lambda: reel(folder, p["video"], collab, caption_of(folder), True) if p.get("type") == "reel" else carousel(folder, collab)))
+        jobs.append(("post", lambda: reel(folder, p["video"], collab, caption_of(folder), True) if p.get("type") == "reel" else photo(folder, collab) if p.get("type") == "photo" else carousel(folder, collab)))
     if p.get("date") == TODAY and p.get("story_status") == "scheduled":
         jobs.append(("story", lambda: stories(folder, p["stories"]) if p.get("stories") else story(folder, p.get("story_video", "story.jpg"))))
     if p.get("reel_date") == TODAY and p.get("reel_status") == "scheduled":
