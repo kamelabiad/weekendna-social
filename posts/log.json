@@ -1283,6 +1283,24 @@
       "story_video": "story.mp4",
       "story_music": "oud-alexmorgan.mp3 @90s",
       "note": "Weekly task 20 Dec 2026. Sun recap (Batroun, Byblos, the NYE fireplace list) + teaser 'Next week: the first weekend of 2027', reply MOUNTAIN, SEA or CITY. If a week's post did not go out, rebuild before publishing."
+    },
+    {
+      "folder": "2026-12-aqualand-new-year-video",
+      "type": "reel",
+      "owner": "Aqualand Hotel & Resort (video service example)",
+      "listing_ids": [
+        18,
+        24
+      ],
+      "instagram": "aqualandbatroun",
+      "date": "2026-12-26",
+      "status": "scheduled",
+      "video": "reel.mp4",
+      "kind": "collab",
+      "season": "New Year",
+      "pinned": true,
+      "music": "baked into the video (Auld Lang Syne arrangement); do not change",
+      "note": "PINNED: Kamel asked on 25 Dec 2026 for this Reel on Sat 26 Dec at the normal daily time, as a collab with @aqualandbatroun; he says Aqualand is fine with it. It introduces the paid video service. Do not move, redesign or re-caption. The Sat story (2026-12-stories-26) still goes out."
     }
   ],
   "owners_without_instagram": [
