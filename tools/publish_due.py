@@ -73,7 +73,9 @@ def photo(folder, collab):
     cap = caption_of(folder)
     if already_posted(cap, "FEED"): return "already on Instagram"
     d = {"image_url": f"{RAW}/{folder}/photo.jpg", "caption": cap}
-    if collab: d["collaborators"] = json.dumps([collab])
+    if collab:
+        d["collaborators"] = json.dumps([collab])
+        d["user_tags"] = json.dumps([{"username": collab, "x": 0.5, "y": 0.3}])
     return publish(call(f"{IG}/media", d)["id"])
 
 def reel(folder, video, collab, caption, to_feed):
