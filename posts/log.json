@@ -1372,6 +1372,18 @@
       "season": "winter",
       "pinned": true,
       "note": "PINNED: Kamel's own poster, scheduled at his request on 26 Dec 2026. Single feed photo plus story.jpg. Do not move, redesign or re-caption."
+    },
+    {
+      "folder": "2027-01-poster-2027-weekend",
+      "type": "photo",
+      "owner": "Weekendna (2027 starts with a weekend poster)",
+      "date": "2027-01-01",
+      "status": "scheduled",
+      "story_status": "scheduled",
+      "kind": "brand",
+      "season": "new year",
+      "pinned": true,
+      "note": "PINNED: Kamel's own New Year poster, scheduled at his request on 26 Dec 2026. Single feed photo plus story.jpg. Do not move, redesign or re-caption."
     }
   ],
   "owners_without_instagram": [
