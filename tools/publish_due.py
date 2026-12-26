@@ -166,6 +166,6 @@ for p in log["posts"]:
             report.append(f"FAILED {name}: {e}")
 if not report and any(x.get("date") == TODAY and "published" in (x.get("status"), x.get("story_status")) for x in log["posts"]):
     report.append("Today's items are already published (posted early at Kamel's request). Do NOT move or publish any other item today.")
-if not report: report.append(f"Nothing due on {TODAY}. Kamel's rule: never move an item with pinned: true to today to fill an empty day. 29 Dec 2026 is held for his followers Reel.")
+if not report: report.append(f"Nothing due on {TODAY}. Kamel's rule: never move an item with pinned: true to today to fill an empty day. 30 Dec 2026 is held for his followers Reel.")
 print("\n".join(report))
 sys.exit(1 if failed else 0)
