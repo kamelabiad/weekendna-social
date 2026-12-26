@@ -163,3 +163,9 @@ Remotion Reels start on a pure black frame 0, so Instagram showed a black previe
 ## Pinned posts (Kamel, 31 Oct 2026)
 - Items in `posts/log.json` with `"pinned": true` are Kamel's own designs on a date he chose (e.g. `2026-11-aqualand-ad`, Sun 1 Nov). Weekly planning must never move, redesign or re-caption them; plan around them. When Kamel inserts a post and says "push the rest one day", shift non-Drop items later by the free days, but Friday Drops stay on Thursdays (and their recap Reels on Fridays). The next weekly task then re-slots the shifted items back into the weekly pattern (Mon pure, Tue light carousel, Wed collab Reel, Thu/Fri Drop, Sat social proof or pure, Sun education), as done on 1 Nov 2026.
 - **Video stories (Kamel, 31 Oct 2026):** a post item may set `"story_video": "story.mp4"`; the publisher then sends that video as the story instead of story.jpg (music is baked into the video, which is how a story gets music). If a video story fails to process, publish `story.jpg` once as the fallback and tell Kamel.
+
+## Kamel's pop-out posters (26 Dec 2026)
+- New post type `"type": "photo"` in `posts/log.json`: a single feed picture (`photo.jpg`, 1080x1350) plus `story.jpg` (1080x1920). `tools/publish_due.py` handles it. No carousel, Reel, story video or `whatsapp.txt` is needed for these.
+- Fixed plan, all pinned, do not move, redesign, re-caption or add a second feed post on these days: 26 Dec Aqualand Reel, 27 Dec Acampar Reel, 29 Dec Get me out of here, 30 Dec Phare du Nord (collab), 1 Jan 2027 starts with a weekend, 2 Jan One chalet to go, 4 Jan From slope to sofa.
+- 28 Dec is held for Kamel's followers Reel ("She pressed Follow"). Do not plan a feed post there. If the Reel isn't in `posts/log.json` by then, leave the day without a feed post.
+- Free for weekly planning: 31 Dec, 3 Jan, and from 5 Jan.
