@@ -1,8 +1,9 @@
-Last run: Fri 25 Dec 2026, ~19:55 UK time (forced run requested by Kamel, new token)
+Last run: Sat 26 Dec 2026, 09:15 UTC (forced early run requested by Kamel, second try)
 
 Published:
-- 2026-12-weekend-edit-byblos (Solitere Suites Reel, collab @soliteresuites): https://www.instagram.com/reel/DhYkqEyJwLV/
-- 2026-12-karst-wedding (Domaine du Karst Reel, collab @domainedukarst): https://www.instagram.com/reel/DhYkuSHBGI7/
+- 2026-12-aqualand-new-year-video (Aqualand Reel, collab @aqualandbatroun): https://www.instagram.com/reel/DhaAeYrMmVJ/
+- 2026-12-stories-26 (Weekendna Sat FAQ story): https://www.instagram.com/stories/weekendna.lb/4060559770017936867
 
 Site check: weekendna.com/en reachable.
-Not touched: 2026-12-aqualand-new-year-video stays pinned to 26 Dec. No later item pulled forward.
+Not touched: no other item moved or published (step 6 skipped as asked).
+publish_due.py: the 17:00 UK run today will report "Today's items are already published" and do nothing.
