@@ -169,3 +169,6 @@ Remotion Reels start on a pure black frame 0, so Instagram showed a black previe
 - Fixed plan, all pinned, do not move, redesign, re-caption or add a second feed post on these days: 26 Dec Aqualand Reel, 27 Dec Acampar Reel, 29 Dec Get me out of here, 30 Dec Phare du Nord (collab), 1 Jan 2027 starts with a weekend, 2 Jan One chalet to go, 4 Jan From slope to sofa.
 - 28 Dec is held for Kamel's followers Reel ("She pressed Follow"). Do not plan a feed post there. If the Reel isn't in `posts/log.json` by then, leave the day without a feed post.
 - Free for weekly planning: 31 Dec, 3 Jan, and from 5 Jan.
+- **Daily task:** the "nothing due today, pull a later item forward" step never applies to items with `"pinned": true`. On an empty day use a non-pinned ready item, or post nothing and tell Kamel. Never pull anything into 28 Dec.
+- Kamel approved all of these in chat (they are in `posts/approvals.json`), so the Sunday approval task doesn't need to ask again.
+- **Skip these dates (Kamel, 26 Dec 2026):** 26, 27, 28, 29, 30 Dec and 1, 2, 4 Jan already have his own posts. The weekly task must not plan or build any feed post or Reel for them.

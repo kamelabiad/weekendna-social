@@ -1393,7 +1393,7 @@
     "Moobs House",
     "Gracias Guesthouse"
   ],
-  "_how": "tools/publish_due.py runs daily (19:24 Beirut) and publishes: the post (status) and Weekendna story (story_status; 'stories' list for a sequence) on 'date', and the Reel version (reel_status) on 'reel_date'. Items with drop: true publish only when drop_confirmed is true (Kamel confirms). Each folder's whatsapp.txt is the message Kamel forwards to the owner on post day.",
+  "_how": "tools/publish_due.py runs daily (19:24 Beirut) and publishes: the post (status) and Weekendna story (story_status; 'stories' list for a sequence) on 'date', and the Reel version (reel_status) on 'reel_date'. Items with drop: true publish only when drop_confirmed is true (Kamel confirms). Each folder's whatsapp.txt is the message Kamel forwards to the owner on post day. Items with \"pinned\": true are Kamel's own and stay on their date: no task may move, redesign or re-caption them, not even to fill an empty day. Dates taken by Kamel, plan no other feed post or Reel there: 26-30 Dec 2026 and 1, 2, 4 Jan 2027.",
   "assets": [
     {
       "owner": "Domaine du Karst",
