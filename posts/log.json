@@ -1279,7 +1279,7 @@
       "type": "stories",
       "owner": "Weekendna (stories)",
       "date": "2026-12-27",
-      "story_status": "scheduled",
+      "story_status": "published",
       "kind": "stories",
       "season": "winter",
       "story_video": "story.mp4",
@@ -1314,13 +1314,14 @@
       ],
       "instagram": "acamparfaraya",
       "date": "2026-12-27",
-      "status": "scheduled",
+      "status": "published",
       "video": "reel.mp4",
       "kind": "collab",
       "season": "winter",
       "pinned": true,
       "music": "baked into the video (warm acoustic + sound effects); do not change",
-      "note": "PINNED: Kamel asked on 25 Dec 2026 for this Reel on Sun 27 Dec at the normal daily time, as a collab with @acamparfaraya (an exception to the stories-only Sunday). Do not move, redesign or re-caption. The Sun story (2026-12-stories-27) still goes out."
+      "note": "PINNED: Kamel asked on 25 Dec 2026 for this Reel on Sun 27 Dec at the normal daily time, as a collab with @acamparfaraya (an exception to the stories-only Sunday). Do not move, redesign or re-caption. The Sun story (2026-12-stories-27) still goes out.",
+      "permalink": "https://www.instagram.com/reel/Dhdb3MBsCWN/"
     },
     {
       "folder": "2026-12-poster-get-me-out",
