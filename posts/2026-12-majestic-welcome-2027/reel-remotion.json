@@ -1,0 +1,21 @@
+{
+ "music": "music/lounge-aurec.mp3",
+ "musicStart": 45,
+ "bpm": 99,
+ "shots": [
+  {"photo": "photos/l23/23-03.webp", "seconds": 2.724, "move": "pan_right", "fx": 0.6, "fy": 0.45,
+   "text": {"type": "hook", "en": "Welcome 2027 with a sea view in Byblos"}},
+  {"photo": "photos/l45/45-02.webp", "seconds": 2.724, "move": "zoom_in", "fx": 0.7,
+   "text": {"type": "title", "name": "Majestic Byblos Grand Hotel", "pill": "Byblos · Jbeil"}},
+  {"photo": "photos/l23/23-02.webp", "seconds": 2.724, "move": "pan_left", "fx": 0.55,
+   "text": {"type": "room", "name": "Deluxe Room", "en": "Twin or king bed, a private balcony", "price": "$130 / night"}},
+  {"photo": "photos/l45/45-01.webp", "seconds": 2.724, "move": "zoom_out", "fx": 0.5,
+   "text": {"type": "room", "name": "Majestic Room", "en": "More space, a sofa bed and a balcony", "price": "$150 / night"}},
+  {"photo": "photos/l46/46-01.webp", "seconds": 2.724, "move": "pan_right", "fx": 0.5, "framed": true,
+   "text": {"type": "room", "name": "Family Room", "en": "2 bedrooms, a bathtub, up to 4", "price": "$250 / night"}},
+  {"photo": "photos/l47/47-01.webp", "seconds": 2.724, "move": "pan_left", "fx": 0.5,
+   "text": {"type": "room", "name": "Family Suite", "en": "2 bedrooms, a living room, a sea-view balcony", "price": "$305 / night"}},
+  {"photo": "photos/l45/45-04.webp", "seconds": 4.94, "move": "zoom_out",
+   "text": {"type": "end", "name": "Majestic Byblos Grand Hotel", "price": "From $130 / night"}}
+ ]
+}
