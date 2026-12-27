@@ -1385,6 +1385,35 @@
       "season": "new year",
       "pinned": true,
       "note": "PINNED: Kamel's own New Year poster, scheduled at his request on 26 Dec 2026. Single feed photo plus story.jpg. Do not move, redesign or re-caption."
+    },
+    {
+      "folder": "2026-12-weekend-edit-faraya",
+      "type": "reel",
+      "owner": "K'Montana Faraya (The Weekend Edit)",
+      "listing_ids": [
+        71
+      ],
+      "instagram": null,
+      "date": "2026-12-31",
+      "status": "scheduled",
+      "video": "reel.mp4",
+      "kind": "pure",
+      "track": "weekend-edit",
+      "season": "winter",
+      "music": "calm-acoustic-andriig.mp3 @20s",
+      "note": "Weekly task 27 Dec 2026. Thu 31 Dec THE WEEKEND EDIT for the New Year weekend (Fri 1 Jan holiday). NEW CLIENT (listing 71, K'Montana, Faraya; found on the site 27 Dec, listing created 20 Dec), first post. Facts from listing 71: 60 m2 first-floor chalet, fireplace, bar area, open kitchen, 2 bedrooms, 4 beds, 1 bathroom, diesel heating, Wi-Fi, 24h electricity, free parking, 7 min from the ski slopes, $180/night, 45 min. Guest count left out (listing says max 8, description says sleeps 4; asked Kamel). Site title has a typo 'K'Monatana'; the owner's name and description say K'Montana, used here. Forecast (weather-forecast.com, 27 Dec): rain Mon 28-Tue 29, then dry and sunny Thu 31-Sun 3 Jan, cold in Faraya: fireplace + views fit; no weather or snow claim in the copy. No handle yet, so no collaborator; Save end card, Follow last. 16 s."
+    },
+    {
+      "folder": "2027-01-stories-03",
+      "type": "stories",
+      "owner": "Weekendna (stories)",
+      "date": "2027-01-03",
+      "story_status": "scheduled",
+      "kind": "stories",
+      "season": "winter",
+      "story_video": "story.mp4",
+      "story_music": "lounge-aurec.mp3 @60s",
+      "note": "Weekly task 27 Dec 2026. Sun recap 'First week of 2027: where to next?' (Faraya by the fire, a Batroun wedding venue), reply with a town or region (K'Montana view photo). Built by tools/examples/make_week_dec28_jan03.py."
     }
   ],
   "owners_without_instagram": [
@@ -1485,6 +1514,11 @@
       "last_published": null,
       "next_scheduled": null,
       "note": "New client 13 Dec 2026 (listing 69, Adshit near Nabatieh, region Tyre). Not planned: only 2 photos (one with a person, one with a text/phone overlay) and a summer-looking pool; winter rule. Asked Kamel for winter footage of the heated pool + handle."
+    },
+    "K'Montana Faraya": {
+      "last_published": null,
+      "next_scheduled": "2026-12-31",
+      "note": "New client 27 Dec 2026 (listing 71, Faraya). Handle not known yet; guest count and title typo asked."
     }
   },
   "parked": [

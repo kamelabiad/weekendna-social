@@ -1,0 +1,21 @@
+{
+ "music": "music/calm-acoustic-andriig.mp3",
+ "musicStart": 20,
+ "bpm": 123,
+ "shots": [
+  {"photo": "photos/l71/71-02.webp", "seconds": 2.251, "move": "zoom_in",
+   "text": {"type": "hook", "en": "Your first weekend of 2027, by the fire in Faraya"}, "fy": 0.55},
+  {"photo": "photos/l71/71-07.webp", "seconds": 2.251, "move": "pan_left",
+   "text": {"type": "title", "name": "K'Montana", "pill": "Faraya · 45 min from Beirut"}, "framed": true},
+  {"photo": "photos/l71/71-01.webp", "seconds": 2.251, "move": "pan_right",
+   "text": {"type": "fact", "en": "A fireplace, a bar corner and an open kitchen"}, "fx": 0.5},
+  {"photo": "photos/l71/71-06.webp", "seconds": 2.251, "move": "zoom_out",
+   "text": {"type": "fact", "en": "60 m², 2 bedrooms, 4 beds"}, "fx": 0.5},
+  {"photo": "photos/l71/71-05.webp", "seconds": 2.251, "move": "pan_left",
+   "text": {"type": "fact", "en": "7 minutes from the ski slopes"}, "fx": 0.5},
+  {"photo": "photos/l71/71-03.webp", "seconds": 2.251, "move": "zoom_in",
+   "text": {"type": "fact", "en": "Diesel heating, Wi-Fi, 24h electricity"}, "fx": 0.5},
+  {"photo": "photos/l71/71-02.webp", "seconds": 4.202, "move": "zoom_out",
+   "text": {"type": "end", "name": "K'Montana", "price": "$180 / night"}}
+ ]
+}
