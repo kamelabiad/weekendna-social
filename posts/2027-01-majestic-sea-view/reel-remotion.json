@@ -4,7 +4,7 @@
  "bpm": 99,
  "shots": [
   {"photo": "photos/l23/23-03.webp", "seconds": 2.724, "move": "pan_right", "fx": 0.6, "fy": 0.45,
-   "text": {"type": "hook", "en": "Welcome 2027 with a sea view in Byblos"}},
+   "text": {"type": "hook", "en": "A winter weekend with a sea view in Byblos"}},
   {"photo": "photos/l45/45-02.webp", "seconds": 2.724, "move": "zoom_in", "fx": 0.7,
    "text": {"type": "title", "name": "Majestic Byblos Grand Hotel", "pill": "Byblos · Jbeil"}},
   {"photo": "photos/l23/23-02.webp", "seconds": 2.724, "move": "pan_left", "fx": 0.55,
