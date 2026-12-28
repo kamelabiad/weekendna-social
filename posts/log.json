@@ -1328,12 +1328,13 @@
       "type": "photo",
       "owner": "Weekendna (Get me out of here poster)",
       "date": "2026-12-28",
-      "status": "scheduled",
-      "story_status": "scheduled",
+      "status": "published",
+      "story_status": "published",
       "kind": "brand",
       "season": "winter",
       "pinned": true,
-      "note": "PINNED: Kamel's own poster, scheduled at his request on 25 Dec 2026. Single feed photo (type photo, photo.jpg) plus story.jpg. Moved from 29 to 28 Dec at Kamel's request (26 Dec 2026). Do not move, redesign or re-caption. "
+      "note": "PINNED: Kamel's own poster, scheduled at his request on 25 Dec 2026. Single feed photo (type photo, photo.jpg) plus story.jpg. Moved from 29 to 28 Dec at Kamel's request (26 Dec 2026). Do not move, redesign or re-caption. ",
+      "permalink": "https://www.instagram.com/p/Dhf__pIINpU/"
     },
     {
       "folder": "2026-12-poster-phare-du-nord",
